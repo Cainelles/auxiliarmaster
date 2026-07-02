@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auxiliar mestre</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+    <a href="index.html">
+        <img class="logo" src="img/Logo.png" alt="PLAN">
+    </a>
+
+    <h2>AUXILIAR MASTER</h2>
+
+    <div class="calendario-box">
+        <span id="semanaAtual"></span>
+        <span id="periodoSemana"></span>
+    </div>
+</header>
+
+<main>
+    <h1 class="titulo-principal">ATALHOS</h1>
+
+    <div class="atalhos">
+        <button class="atalho" onclick="window.open('https://portalspt.petrobras.com.br/spt/pages/comum/cookieMenu.jsf', '_blank')">
+    <img src="/img/logo.png" alt="SPT" class="icone"><br>
+    SPT
+</button>
+
+<button class="atalho" onclick="window.open('https://confiabilidadeonline.petrobras.com.br/login/', '_blank')">
+    <img src="/img/logo.png" alt="Confiabilidade" class="icone"><br>
+    Confiabilidade
+</button>
+
+<button class="atalho" onclick="window.open('http://10.150.15.18/mi/gpi/', '_blank')">
+    <img src="/img/logo.png" alt="GPI" class="icone"><br>
+    GPI
+</button>
+
+<button class="atalho" onclick="window.open('http://10.150.15.18/ma-ee/#', '_blank')">
+    <img src="/img/logo.png" alt="MA/EE" class="icone"><br>
+    MA/EE
+</button>
+
+<button class="atalho" onclick="window.open('/aent.vbs', '_blank')">
+    <img src="/img/logo.png" alt="AENT" class="icone"><br>
+    AENT
+</button>
+
+<button class="atalho" onclick="window.open('/busc.vbs', '_blank')">
+    <img src="/img/logo.png" alt="omantig" class="icone"><br>
+    Buscar ordens antigas
+</button>
+    </div>
+
+    <h1 class="titulo-principal">DIAS DA SEMANA</h1>
+
+    <div id="catalogo"></div>
+
+</main>
+
+<footer class="footer">
+
+    <div class="footer-logo">
+        <img src="img/logo.png" alt="3H Móveis">
+        <h2>PLANEJAMENTO</h2>
+    </div>
+
+    <div class="footer-info">
+        <p><strong>GPI</strong><br>
+            <a href="http://10.150.15.18/mi/gpi/" target="_blank">Site GPI</a>
+        </p>
+
+        <p><strong>MA/EE</strong><br>
+            <a href="http://10.150.15.18/ma-ee/#" target="_blank">Site MA/EE</a>
+        </p>
+
+        <p><strong>SPT</strong><br>
+            <a href="https://portalspt.petrobras.com.br/spt/pages/comum/cookieMenu.jsf" target="_blank">SPT</a>
+        </p>
+
+        <p><strong>CONFIABILIDADE</strong><br>
+            <a href="https://confiabilidadeonline.petrobras.com.br/login/" target="_blank">Confiabilidade</a>
+        </p>
+    </div>
+
+    <div class="footer-copy">
+        © 2026 Cainelles.plan — Todos os direitos reservados.
+    </div>
+
+</footer>
+
+<script src="script.js"></script>
+<script src="calendario.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,203 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #252536;
+    color: white;
+    min-height: 100vh;
+}
+
+.atalhos {
+    display: grid;
+    grid-template-columns: repeat(3, 180px);
+    gap: 20px;
+    justify-content: center;
+}
+
+.atalho {
+    width: 180px;
+    height: 180px;
+    border: none;
+    border-radius: 17px;
+    background: #0d6efd;
+    justify-items: center;
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .2s;
+    box-shadow: 0 4px 10px rgba(0,0,0,.15);
+}
+
+.icone {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 6px;
+}
+
+.atalho:hover {
+    transform: translateY(-4px);
+    background: #0b5ed7;
+}
+
+.atalho:active {
+    transform: scale(.98);
+}
+
+/* HEADER LIMPO */
+header {
+    min-height: 80px;
+    padding: 10px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(255,255,255,.1);
+}
+
+.logo {
+    width: 100px;
+}
+
+/* CALENDÁRIO */
+.calendario-box {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    font-size: 14px;
+    color: #2d6fbb;
+}
+
+#semanaAtual {
+    font-weight: bold;
+    font-size: 16px;
+    color: white;
+}
+
+#periodoSemana {
+    font-size: 12px;
+    opacity: 0.7;
+}
+
+/* TÍTULO */
+.titulo-principal {
+    text-align: center;
+    margin-top: 30px;
+}
+
+/* CATÁLOGO */
+#catalogo {
+    width: min(95%, 1200px);
+    margin: 30px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+/* CARD PRINCIPAL */
+.produto {
+    cursor: pointer;
+    transition: .25s;
+}
+
+.produto:hover {
+    transform: scale(1.01);
+}
+
+/* CARD INTERNO */
+.card {
+    width: 100%;
+    border: 2px solid #2d6fbb;
+    border-radius: 25px;
+    background: transparent;
+
+    display: flex;
+    align-items: flex-start;
+}
+
+.texto {
+    padding: 18px 35px;
+}
+
+.card h2 {
+    font-size: clamp(18px, 3vw, 32px);
+    font-weight: 300;
+}
+
+/* TAREFAS */
+.tarefas {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.tarefa {
+    font-size: 14px;
+    color: rgba(255,255,255,.75);
+    padding-left: 12px;
+    border-left: 2px solid rgba(45,111,187,.7);
+    line-height: 1.3;
+}
+
+.tarefa:hover {
+    color: white;
+    border-left: 2px solid #2d6fbb;
+    transform: translateX(3px);
+}
+
+/* FOOTER */
+.footer {
+    margin-top: 80px;
+    border-top: 1px solid rgba(255,255,255,.1);
+    padding: 50px 20px 25px;
+    text-align: center;
+    background: rgba(0,0,0,.15);
+}
+
+.footer-logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.footer-logo img {
+    width: 120px;
+}
+
+.footer-logo h2 {
+    font-size: 32px;
+    font-weight: 300;
+}
+
+.footer-info {
+    margin-top: 35px;
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    flex-wrap: wrap;
+}
+
+.footer-info a {
+    color: #2d6fbb;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.footer-info a:hover {
+    color: white;
+}
+
+.footer-copy {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255,255,255,.08);
+    color: rgba(255,255,255,.55);
+    font-size: 14px;
+}
